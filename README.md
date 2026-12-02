@@ -58,7 +58,5 @@ All requirements mentioned in Task 4 have been successfully implemented.
 - Objects detected with green bounding boxes
 - Unique ID displayed above each object
 
-
-## Author: Purnima Gangwar.
 ## Thank You!
 
